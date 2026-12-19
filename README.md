@@ -59,6 +59,9 @@
 <a href="https://github.com/1arhmch">
   <img src="https://img.shields.io/badge/GitHub-1arhmch-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub profile" />
 </a>
+<a href="https://www.instagram.com/yk.arhm/">
+  <img src="https://img.shields.io/badge/Instagram-@yk.arhm-0B1020?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram profile" />
+</a>
 
 <br/><br/>
 
