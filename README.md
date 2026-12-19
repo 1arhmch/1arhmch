@@ -1,11 +1,11 @@
 <!-- Profile README for 1arhmch -->
 <div align="center">
 
-# Hey there, I'm Arham 👋
+# Hey, I'm Arham 👋
 
-### Computer Science Student | Aspiring Developer | AI & Tech Enthusiast
+### BS Artificial Intelligence Student | Aspiring AI & Software Developer
 
-*Learning, building, and improving one step at a time.*
+Learning by building, experimenting, and solving problems — one project at a time.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=1arhmch&label=Profile%20Views&color=0e75b6&style=flat)
 ![GitHub followers](https://img.shields.io/github/followers/1arhmch?label=Followers&style=flat&color=blue)
@@ -14,26 +14,27 @@
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science student passionate about technology and problem-solving.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and software development.
-- 💻 Learning by experimenting, building projects, and exploring new tools.
-- 🔐 Curious about cybersecurity and digital safety.
-- 🌱 Always working to improve my coding and problem-solving skills.
+- 🎓 I'm a **BS Artificial Intelligence student** with a growing interest in software development.
+- 🤖 Exploring **Artificial Intelligence, Machine Learning, and data science**.
+- 🧠 Studying search algorithms, data preprocessing, classification, and neural networks.
+- 💡 I enjoy learning new technologies and turning concepts into practical work.
+- 🌱 Focused on improving my programming, problem-solving, and development skills.
 
-## 🧰 Technologies & Tools
+## 🛠️ Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,git,github,vscode&perline=7" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,git,github,vscode&perline=7" alt="Python, C++, HTML, CSS, Git, GitHub and VS Code" />
 </p>
 
-## 📌 My GitHub Projects
+## 📂 Featured Repository
 
-- 📂 [BSAI](https://github.com/1arhmch/BSAI)
-- 🛠️ [Arhm-utils](https://github.com/1arhmch/Arhm-utils)
+<a href="https://github.com/1arhmch/BSAI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=1arhmch&repo=BSAI&theme=tokyonight&hide_border=true" alt="BSAI repository card" />
+</a>
 
-*More projects and experiments coming soon!*
+More projects and learning experiments will be added as I continue developing my skills.
 
 ## 📊 GitHub Overview
 
@@ -46,18 +47,20 @@
   <img src="https://streak-stats.demolab.com?user=1arhmch&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/1arhmch">
-    <img src="https://img.shields.io/badge/GitHub-1arhmch-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-1arhmch-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
 </p>
 
 ---
 
 <div align="center">
-  **“Great things are built one commit at a time.”**
-  <br />
-  ⭐ Thanks for visiting my profile!
+
+**“Great things are built one commit at a time.”**
+
+⭐ Thanks for visiting my profile!
+
 </div>
