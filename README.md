@@ -52,15 +52,7 @@
 
 </div>
 
-## <img src="https://img.shields.io/badge/05-CONTRIBUTION%20SNAKE-7C3AED?style=flat-square" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/1arhmch/1arhmch/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
-
-</div>
-
-## <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-00B8D9?style=flat-square" />
+## <img src="https://img.shields.io/badge/05-LET'S%20CONNECT-00B8D9?style=flat-square" />
 
 <div align="center">
 
